@@ -8,7 +8,7 @@ This will include the basic formatting and functionality such as model creation 
 
 To install with the package manager, run:
 
-    $ poetry add giant-newsletter
+    $ uv add giant-newsletter
 
 You should then add `"newsletter"` to the `INSTALLED_APPS` in your settings file and to the `Makefile`.  
 
