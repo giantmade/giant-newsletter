@@ -1,9 +1,6 @@
-import pytest
-
 from django.test import Client
 from django.urls import resolve, reverse
-
-from . import conftest
+import pytest
 
 
 @pytest.mark.django_db
