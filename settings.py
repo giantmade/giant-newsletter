@@ -1,4 +1,3 @@
-
 SECRET_KEY = "giant-newsletter"
 
 
@@ -48,10 +47,10 @@ MIDDLEWARE = [
 
 SITE_ID = 1
 
-LANGUAGE_CODE = 'en-gb'
+LANGUAGE_CODE = "en-gb"
 
 LANGUAGES = [
-    ('en-gb', 'English'),
+    ("en-gb", "English"),
 ]
 
 ROOT_URLCONF = "newsletter.tests.urls"

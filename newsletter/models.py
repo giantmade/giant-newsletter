@@ -1,5 +1,4 @@
 from django.db import models
-
 from mixins.models import TimestampMixin
 
 
