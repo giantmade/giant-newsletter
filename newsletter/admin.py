@@ -1,9 +1,8 @@
 from django.conf import settings
 from django.contrib import admin
+from mixins.admin import CSVAdminMixin
 
 from . import models
-
-from mixins.admin import CSVAdminMixin
 
 
 @admin.register(models.Subscription)
@@ -12,11 +11,11 @@ class SubscriptionAdmin(CSVAdminMixin):
     Admin for subscription model
     """
 
-    list_display = getattr(
-        settings, "NEWSLETTER_ADMIN_LIST_DISPLAY", ["email", "created_at"]
-    )
+    list_display = getattr(settings, "NEWSLETTER_ADMIN_LIST_DISPLAY", ["email", "created_at"])
     readonly_fields = getattr(
-        settings, "NEWSLETTER_ADMIN_READONLY_FIELDS", ["created_at", "updated_at"],
+        settings,
+        "NEWSLETTER_ADMIN_READONLY_FIELDS",
+        ["created_at", "updated_at"],
     )
     fieldsets = getattr(
         settings,

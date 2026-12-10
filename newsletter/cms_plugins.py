@@ -1,11 +1,8 @@
 from cms.plugin_base import CMSPluginBase
 from cms.plugin_pool import plugin_pool
-
-from django.urls import reverse
 from django.conf import settings
-from django.shortcuts import redirect, render
 
-from . import models, forms
+from . import forms
 
 __all__ = ["NewsletterPlugin"]
 

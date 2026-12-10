@@ -1,6 +1,6 @@
-from django.urls import reverse
 from django.conf import settings
 from django.shortcuts import redirect, render
+from django.urls import reverse
 from django.views.decorators.csrf import csrf_exempt
 
 from . import forms
@@ -25,5 +25,7 @@ def index(request):
         return redirect(reverse(success_url) + "?thanks")
 
     return render(
-        request, template_name, {"form": form, "thanks": "thanks" in request.GET},
+        request,
+        template_name,
+        {"form": form, "thanks": "thanks" in request.GET},
     )
